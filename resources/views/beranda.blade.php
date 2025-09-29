@@ -1,6 +1,6 @@
 @extends('index')
 @section('konten')
-    <div class="container mt-4">
+    {{-- <div class="container mt-4">
         <div class="bgatas"></div>
         <div class="row d-flex justify-content-center" style="margin-top: -3rem">
             <div class="col-md-11">
@@ -13,11 +13,11 @@
                 </div>
             </div>
         </div>
-    </div>
+    </div> --}}
 
-    <div class="container mt-4">
+    {{-- <div class="container mt-4">
         @foreach ($data as $d)
-            <div class="card shadow-sm rounded-3 my-2">
+            <div class="card my-2">
                 <div class="card-body">
                     <div class="row">
                         <!-- Kiri -->
@@ -65,5 +65,25 @@
                 </div>
             </div>
         @endforeach
-    </div>
+    </div> --}}
+
+    <div class="container">
+        @foreach ($data as $d)
+            <div class="card my-3">
+                <div class="card-body">
+                    <h4>{{$d->namakereta}}</h4>
+                    <p>{{$d->kelas}}</p>
+                    <h5>{{$d->dari}} - {{$d->ke}} ({{$d->jamberangkat}} - {{$d->jamtiba}})</h5>
+                    <p>Durasi {{$d->durasi}} jam</p>
+                    <hr>
+                    <p>IDR {{number_format($d->harga, 0,'.','.')}}</p>
+                    <p>Kouta {{$d->kouta}} kursi</p>
+                    <hr>
+                    <a href="{{url('pesan/'.$d->id)}}" class="text-primary small fw-bold mt-2">Lihat detail</a>
+                </div>
+            </div>
+        @endforeach
+    </div>  
 @endsection
+
+

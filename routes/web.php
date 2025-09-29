@@ -13,3 +13,7 @@ Route::get('/cetaktiket/{id}', [PesanController::class, 'cetaktiket']);
 Route::get('/cektiket', function () {
     return view('cektiket');
 });
+
+Route::get('c2', function () {
+    return view('c2');
+});
