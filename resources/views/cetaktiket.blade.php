@@ -6,7 +6,7 @@
   <title>Cetak Tiket Kereta Api</title>
   <!-- Bootstrap 5 -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <style>
+  {{-- <style>
     .ticket-card {
       max-width: 600px;
       margin: 30px auto;
@@ -16,7 +16,7 @@
       width: 120px;
       height: 120px;
     }
-  </style>
+  </style> --}}
 </head>
 <body class="bg-light">
 
@@ -72,11 +72,11 @@
         {{$data->jumlahpenumpang}} orang
       </div>
     </div>
-    <div class="text-center mt-4">
+    {{-- <div class="text-center mt-4">
       <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=PDLNGN{{$data->id}}" 
            alt="QR Code" class="qr-code">
       <p class="mt-2"><small>Scan untuk validasi tiket</small></p>
-    </div>
+    </div> --}}
   </div>
   <div class="card-footer text-center text-muted">
     Terima kasih telah menggunakan layanan PT. PENDALUNGAN EXPRESS

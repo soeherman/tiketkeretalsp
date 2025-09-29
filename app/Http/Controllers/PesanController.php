@@ -46,6 +46,6 @@ class PesanController extends Controller
     public function cetaktiket($id)
     {
         $data = Pemesanan::find($id);
-        return view('cetaktiket', compact('data'));
+        return view('cetakteiket2', compact('data'));
     }
 }
